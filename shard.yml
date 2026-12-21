@@ -1,0 +1,10 @@
+name: ara3642
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Deserts & Dunes Bearing & Waypoint Calculator — works bearings for desert crossings from your own north/east offsets: distance, true and magnetic bearing, pace count (ARA 3642, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3642:
+    main: src/main.cr
